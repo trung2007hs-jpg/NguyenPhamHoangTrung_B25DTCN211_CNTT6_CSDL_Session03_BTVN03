@@ -2,7 +2,7 @@
 CREATE DATABASE CustomerDB;
 USE CustomerDB;
 
--- 2. Tạo bảng CUSTOMERS (chuẩn MySQL)
+-- 2. Tạo bảng CUSTOMERS
 CREATE TABLE CUSTOMERS (
     CustomerID INT AUTO_INCREMENT PRIMARY KEY,
     FullName VARCHAR(100),
@@ -16,7 +16,7 @@ CREATE TABLE CUSTOMERS (
     Address VARCHAR(255)
 );
 
--- 3. Thêm dữ liệu mẫu (có cả "bẫy dữ liệu")
+-- 3. Thêm dữ liệu mẫu (có cả bẫy dữ liệu)
 INSERT INTO CUSTOMERS (FullName, Email, City, LastPurchaseDate, Status)
 VALUES
 ('Nguyễn Văn A', 'anv@gmail.com', 'Hà Nội', '2025-05-20', 'Active'),
